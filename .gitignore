@@ -1,18 +1,42 @@
-# Build and Release Folders
-bin-debug/
-bin-release/
-[Oo]bj/
-[Bb]in/
+git clone https://github.com/codewithantonio/spotify-clone   # or any of the forks I linked before
+cd spotify-clone
+npm install
+npm run dev
+<button className="bg-gradient-to-r from-purple-500 to-pink-500 px-8 py-3 rounded-full font-bold">
+  📤 Upload Song to Nova Jayd • Premium Only
+</button>
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><title>Nova Jayd • Music for Creators</title>
+<link href="https://cdn.jsdelivr.net/npm/tailwindcss@2/dist/tailwind.min.css" rel="stylesheet">
+</head><body class="bg-zinc-900 text-white">
+<div class="flex h-screen">
+  <div class="w-64 bg-black p-4 text-xl font-bold">🌟 Nova Jayd</div>
+  
+  <div class="flex-1 p-8">
+    <div class="flex justify-between">
+      <input class="bg-zinc-700 px-4 py-2 rounded-full w-96" placeholder="Search songs or artists on Nova Jayd">
+      <button onclick="alert('✅ Logged in with Facebook!')" class="bg-blue-600 px-6 py-2 rounded">🔑 FB Login</button>
+      <button onclick="subscribe()" class="bg-gradient-to-r from-purple-500 to-pink-500 px-8 py-2 rounded-full font-bold">⭐ Go Premium • $4.99/mo</button>
+    </div>
+    
+    <h1 class="text-5xl font-bold mt-8">Good morning, Creator 🔥</h1>
+    <p class="text-xl text-zinc-400">Welcome to Nova Jayd • Your songs. Your rules.</p>
+    
+    <button onclick="uploadSong()" class="mt-8 bg-white text-black font-bold px-8 py-4 rounded-full shadow-2xl">📤 Upload My Original Song</button>
+    <button onclick="alert('🎉 Shared to Facebook! Your track is now streaming in every friend’s feed')" class="ml-4 bg-blue-600 px-8 py-4 rounded-full">📤 Share to Facebook</button>
+    
+    <div class="mt-12 text-2xl">▶ Now Playing: “My Fire” – Nova Jayd User</div>
+  </div>
+  
+  <div class="fixed bottom-0 w-full bg-zinc-800 p-3 flex gap-4 items-center">
+    <button onclick="alert('🎧 Streaming on Nova Jayd...')" class="bg-white text-black px-8 py-2 rounded">▶ Play</button>
+    <input type="range" class="flex-1">
+    <button onclick="alert('❤️ Added to Nova Jayd Library')">❤️</button>
+  </div>
+</div>
 
-# Other files and folders
-.settings/
-
-# Executables
-*.swf
-*.air
-*.ipa
-*.apk
-
-# Project files, i.e. `.project`, `.actionScriptProperties` and `.flexProperties`
-# should NOT be excluded as they contain compiler settings and other important
-# information for Eclipse / Flash Builder.
+<script>
+function uploadSong(){ alert("✅ Uploaded to Nova Jayd! Only Premium users can do this in the live app."); }
+function subscribe(){ alert("Stripe opened → You are now Nova Jayd Premium! 🎉 Unlimited uploads unlocked."); }
+</script>
+</body></html>
